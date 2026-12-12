@@ -2,7 +2,7 @@
 
 ## Spiel, eigene Grafiken und Quellcode
 
-Labyrinth ist eine unabhängige Android-Umsetzung des Schiebelabyrinth-Spielprinzips. Kein offizielles Produkt von Ravensburger. Regelreferenz: Max J. Kobbert / Ravensburger, Labyrinth (2021) und Junior Labyrinth (2022). Markenrechte verbleiben bei den jeweiligen Inhabern. Original-App, Produktfotos und Original-Illustrationen werden nicht mitgeliefert.
+Dieses Spiel basiert auf „Das verrückte Labyrinth“ von Ravensburger, entwickelt von Max J. Kobbert. Die Android-App ist eine unabhängige Umsetzung und kein offizielles Produkt von Ravensburger. Regelreferenz: Max J. Kobbert / Ravensburger, Labyrinth (2021) und Junior Labyrinth (2022). Markenrechte verbleiben bei den jeweiligen Inhabern. Original-App, Produktfotos und Original-Illustrationen werden nicht mitgeliefert.
 
 Die farbigen Schatzillustrationen, Holz-, Stein-, Stoff- und Pergamenttexturen wurden für dieses Projekt mit Imagegen erzeugt. Die Herkunft und verwendeten Beschreibungen stehen in ArtSources. Figuren, Flammen, Materialien und Bewegungen werden durch den Projektcode erzeugt. Für eigene Projektbestandteile wird mit der Veröffentlichung keine zusätzliche offene Lizenz erteilt; siehe LICENSE.md.
 

@@ -113,7 +113,17 @@ namespace Labyrinth
             string text=m==Mode.Classic?"1  Drehe die freie Karte und schiebe sie bei einem goldenen Pfeil ein. Du musst zuerst schieben.\n\n2  Ziehe über verbundene Wege zu deinem aktuellen Schatz. Andere Figuren blockieren dich nicht. Du darfst stehen bleiben.\n\n3  Finde alle deine Schätze und kehre danach auf dein Startfeld zurück.\n\nDie letzte Verschiebung darf nicht direkt rückgängig gemacht werden. Herausgeschobene Figuren kommen auf der gegenüberliegenden Seite wieder herein.":"1  Alle suchen denselben offenliegenden Schatz.\n\n2  Schiebe eine Reihe und ziehe über verbundene Wege. Ist der Schatz schon erreichbar, darfst du in dieser Originalfassung direkt zu ihm ziehen.\n\n3  Wer den Schatz erreicht, erhält ihn. Danach wird das nächste gemeinsame Ziel aufgedeckt.\n\nNach zwölf Schätzen gewinnt, wer die meisten gefunden hat. Es gibt keine Rückkehr zum Start. Die letzte Verschiebung darf nicht direkt zurückgeschoben werden. Herausgeschobene Figuren kommen gegenüber wieder herein. Vor der Partie kannst du bis zu vier Kreuzungen wählen.";
             Modal(m==Mode.Classic?"So geht Klassik":"So geht Junior",text,"Verstanden",()=>{paused=false;if(wasMenu)ShowMenu();else ShowGame();});
         }
-        void ShowCredits(){RectTransform dialog=null;dialog=Modal("Urheberangaben",Resources.Load<TextAsset>("Credits").text,"Projekt & Lizenzen",()=>Application.OpenURL("https://github.com/DenkFrequenz/Labyrinth"),"Zurück",()=>Destroy(dialog.gameObject));}
+        void ShowCredits()
+        {
+            var veil=Panel(screen,new Rect(0,0,1,1),new Color(.005f,.012f,.026f,.76f),false);
+            var panel=Surface(veil,"Project and credits",new Rect(.22f,.12f,.56f,.76f),MenuSurface.Style.Panel);
+            panel.gameObject.AddComponent<MenuEntrance>();
+            Label(panel,"Projekt & Urheber",new Rect(.07f,.84f,.86f,.10f),35,Parchment,true);
+            Label(panel,Resources.Load<TextAsset>("Credits").text,new Rect(.08f,.22f,.84f,.59f),20,MutedInk,false,TextAnchor.UpperLeft);
+            FolioButton(panel,"GitHub-Projekt",new Rect(.07f,.08f,.28f,.09f),()=>Application.OpenURL("https://github.com/DenkFrequenz/Labyrinth"),true,null,21);
+            FolioButton(panel,"Fehler melden",new Rect(.36f,.08f,.28f,.09f),()=>Application.OpenURL("https://github.com/DenkFrequenz/Labyrinth/issues"),false,null,21);
+            FolioButton(panel,"Zurück",new Rect(.65f,.08f,.28f,.09f),()=>Destroy(veil.gameObject),false,null,21);
+        }
         RectTransform Modal(string heading,string message,string yes,Action yesAction,string no=null,Action noAction=null)
         {
             bool longText=message.Length>220;

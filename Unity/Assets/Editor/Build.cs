@@ -35,8 +35,8 @@ namespace Labyrinth.Editor
     {
         public static void Prepare()
         {
-            PlayerSettings.companyName="DenkFrequenz";PlayerSettings.productName="Labyrinth";PlayerSettings.bundleVersion="1.0.0";
-            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android,"de.denkfrequenz.labyrinth");PlayerSettings.Android.bundleVersionCode=1;
+            PlayerSettings.companyName="DenkFrequenz";PlayerSettings.productName="Labyrinth";PlayerSettings.bundleVersion="1.0.1";
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android,"de.denkfrequenz.labyrinth");PlayerSettings.Android.bundleVersionCode=2;
             PlayerSettings.Android.minSdkVersion=AndroidSdkVersions.AndroidApiLevel26;PlayerSettings.Android.targetSdkVersion=AndroidSdkVersions.AndroidApiLevel36;
             PlayerSettings.Android.applicationEntry=AndroidApplicationEntry.Activity;PlayerSettings.Android.targetArchitectures=AndroidArchitecture.ARM64;
             PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android,ScriptingImplementation.IL2CPP);PlayerSettings.SetManagedStrippingLevel(NamedBuildTarget.Android,ManagedStrippingLevel.Low);
@@ -80,7 +80,7 @@ namespace Labyrinth.Editor
         public static void Android()
         {
             Prepare();RuleChecks.Run();Directory.CreateDirectory("Builds");
-            var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/Scenes/Labyrinth.unity"},locationPathName="Builds/Labyrinth-1.0.0.apk",target=BuildTarget.Android,options=BuildOptions.None});
+            var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/Scenes/Labyrinth.unity"},locationPathName="Builds/Labyrinth-1.0.1.apk",target=BuildTarget.Android,options=BuildOptions.None});
             if(result.summary.result!=BuildResult.Succeeded)throw new BuildFailedException(result.summary.result.ToString());
             Debug.Log("LABYRINTH_ANDROID_OK bytes="+result.summary.totalSize);
         }

@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "files": [
     {
       "path": "Unity/Assets/Editor/Build.cs",
-      "sha256": "8570f36f5c5126f0cb2e8f096e8a146158ae052e9ad3942810e8a94f1a125e1f"
+      "sha256": "a2a30979b031cd17e2c19bf6d895f7b0a5c3a004677eea55d11b961f775422a0"
     },
     {
       "path": "Unity/Assets/Editor/Build.cs.meta",
@@ -187,7 +187,7 @@
     },
     {
       "path": "Unity/Assets/Resources/Credits.txt",
-      "sha256": "37f56804ea828417bede38df6eb7d6bc1819c6d93c2f9d2f6ee39a326d07b50c"
+      "sha256": "726ae1173779eb37a6751a8c89303939418b85b05d5bbb1509324004c211567e"
     },
     {
       "path": "Unity/Assets/Resources/Credits.txt.meta",
@@ -899,7 +899,7 @@
     },
     {
       "path": "Unity/Assets/Scripts/MazeApp.cs",
-      "sha256": "e3527c6a399c8e6df8e5671cda93af77a7370ec5e50db8a06f69602b12fc747d"
+      "sha256": "bb03f9983e6240a450a494011b424720c4bffcbd28fe5216355360eae7c66bb1"
     },
     {
       "path": "Unity/Assets/Scripts/MazeApp.cs.meta",
@@ -931,7 +931,7 @@
     },
     {
       "path": "Unity/Assets/Scripts/MenuPresentation.cs",
-      "sha256": "9cb205da201a6d5c3b47a626ba9c70b7cbf5dea20af094e8c9a7f595419d9b3e"
+      "sha256": "43f946a69b7626f416b59c7fa10c9a112f995d5db4407ecbec06290c5e2ca549"
     },
     {
       "path": "Unity/Assets/Scripts/MenuPresentation.cs.meta",
@@ -1167,7 +1167,7 @@
     },
     {
       "path": "Unity/ProjectSettings/ProjectSettings.asset",
-      "sha256": "da73e806a15a864e73ca9d02d5ca7f871c1d211bf2cf8f41b0e7262abb942eca"
+      "sha256": "eee7b13c644b7b869fc1ebdc37d247110582684481d1529a335cb308ad25375a"
     },
     {
       "path": "Unity/ProjectSettings/ProjectVersion.txt",

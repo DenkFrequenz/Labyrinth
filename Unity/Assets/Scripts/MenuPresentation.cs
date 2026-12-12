@@ -65,7 +65,7 @@ public sealed partial class MazeApp {
   VolumeSlider(panel,"Musik",.48f,audioDirector.MusicVolume,v=>audioDirector.MusicVolume=v);
   VolumeSlider(panel,"Spielgeräusche",.27f,audioDirector.EffectsVolume,v=>audioDirector.EffectsVolume=v);
   FolioButton(panel,"Zurück",new Rect(.13f,.11f,.74f,.10f),()=>{paused=wasPaused;Destroy(veil.gameObject);},true,null,24);
-  Button(panel,"Urheberangaben",new Rect(.13f,.025f,.74f,.06f),ShowCredits,Color.clear,MutedInk,16);
+  Button(panel,"Projekt & Urheber",new Rect(.13f,.025f,.74f,.06f),ShowCredits,Color.clear,MutedInk,16);
  }
  void VolumeSlider(Transform parent,string text,float y,float value,Action<float> apply){
   var caption=Label(parent,text,new Rect(.13f,y+.08f,.50f,.055f),23,Parchment,true,TextAnchor.MiddleLeft);
