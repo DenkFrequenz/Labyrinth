@@ -1,0 +1,17 @@
+Unity/[Ll]ibrary/
+Unity/[Tt]emp/
+Unity/[Oo]bj/
+Unity/[Ll]ogs/
+Unity/[Uu]ser[Ss]ettings/
+Unity/[Bb]uilds/
+Unity/[Bb]uild/
+Unity/.utmp/
+Unity/MemoryCaptures/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.idsig
+*.log
+.env*
+.vs/

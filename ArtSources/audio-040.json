@@ -1,0 +1,81 @@
+{
+  "version": "0.4.0",
+  "music": {
+    "title": "The Illusionist",
+    "author": "Scott Buckley",
+    "page": "https://www.scottbuckley.com.au/library/the-illusionist/",
+    "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/07/sb_theillusionist.mp3",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "ArtSources/Scott-Buckley-The-Illusionist.mp3",
+    "sourceSha256": "79d77e41b56bf5e976eedc0f1176d04fd4ac454f0407c3c87c6d257f7b358cd8",
+    "output": "Unity/Assets/Resources/Audio/Score.ogg",
+    "outputSha256": "0bbaf20882c27f64c4d1654790521e1620cb272e12c1b7f03007dbc3de5627c1",
+    "modification": "Two-pass loudness normalization for background playback, stereo 44.1 kHz Ogg Vorbis, runtime crossfade repetition",
+    "integratedLUFS": -22.01,
+    "truePeakDBTP": -6.34,
+    "durationSeconds": 215.1
+  },
+  "effects": {
+    "author": "Kenney",
+    "pack": "Casino Audio",
+    "page": "https://kenney.nl/assets/casino-audio",
+    "license": "CC0",
+    "licenseFile": "ArtSources/Kenney-Casino-License.txt",
+    "files": [
+      {
+        "name": "card-place-1.ogg",
+        "sha256": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810"
+      },
+      {
+        "name": "card-place-2.ogg",
+        "sha256": "903d5050718595e87864dd755643b476ab1a5533080dcc2dddc72570d33ba9f8"
+      },
+      {
+        "name": "card-place-3.ogg",
+        "sha256": "1d988631a6e5201ed1bb0d728f2e43a3ec79401258426858793598044ac95841"
+      },
+      {
+        "name": "card-place-4.ogg",
+        "sha256": "18e3ba713b7259605fd27cdc048085ed56cf86b32403f070b6cb125019f77183"
+      },
+      {
+        "name": "card-shove-1.ogg",
+        "sha256": "1ea667aa6795d5f14239192116ebcbd8f3f47eb1c7faaf2ec56844b9067b8b06"
+      },
+      {
+        "name": "card-shove-3.ogg",
+        "sha256": "399520d483a1466fcaa850b9c407b4edbd5c7f0cbdf17e84dea12e9636326d0d"
+      },
+      {
+        "name": "card-slide-2.ogg",
+        "sha256": "e674a1679ec87b507047fe012d068ad2c412125f56186f0e732684705c2a6888"
+      },
+      {
+        "name": "card-slide-3.ogg",
+        "sha256": "af2ab62656cb3df73316ce5771b8ee1111a840962b21607e3202151e7413c52c"
+      },
+      {
+        "name": "chip-lay-1.ogg",
+        "sha256": "4b2111252ccb64eed67f171e061053849cfbb29873536c03948646f244a3905c"
+      },
+      {
+        "name": "chip-lay-2.ogg",
+        "sha256": "8ca8b2d450741c04ed7b4ba51ed3f73c2400c8b3dbe83b974be4fe4774a76712"
+      },
+      {
+        "name": "chip-lay-3.ogg",
+        "sha256": "bf24ebb417b6279568800dffdb0205d3ec8854c7efe179e8964755a6341727aa"
+      },
+      {
+        "name": "chips-handle-1.ogg",
+        "sha256": "a2c495237fb0dc0dc96ccc2c9840572edd226e6459398ecb631c6c9f9e5408f0"
+      },
+      {
+        "name": "chips-handle-2.ogg",
+        "sha256": "099b6d7d3a71e7d22171a93d124e7366e326d32eb85d718ba29abded8a49c329"
+      }
+    ]
+  },
+  "auditioned": false
+}

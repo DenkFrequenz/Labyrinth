@@ -1,0 +1,43 @@
+{
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Treasures.png",
+      "prompt": "Use case: stylized-concept. Asset type: production 2D treasure illustration atlas for a polished 3D magical family board game. Create a regular grid exactly FIVE columns by SIX rows, thirty equally sized square cells, on a truly transparent background. Each cell has ONE separate centered richly colored hand-painted treasure, no borders, no cell labels, no numbers, no text, no shadows outside its cell. Objects occupy 68 percent of each cell with generous transparent padding; no objects crossing cells. Friendly European fairy-tale board game illustration, high detail, crisp silhouette, warm highlights, ink-like fine dark brown contour, soft painted shading, jewel colors, charming and premium rather than flat vector clip art. Objects in strict row-major order: row 1 golden goblet with ruby, silver sword with blue hilt, tied brown coin pouch with gold coins, ornate antique golden key, faceted blue diamond; row 2 steel knight helmet with red plume, closed purple spellbook with golden clasp, golden royal crown with colored gems, open wooden treasure chest filled with gold, brass candleholder with lit ivory candle; row 3 round purple potion bottle with cork, golden ring with large ruby, friendly brown spider, small grey mouse with pink ears and long curved tail, shiny emerald green beetle; row 4 tawny owl with huge amber eyes, purple bat with spread wings, green lizard, cheerful white-bearded dwarf with red cap, friendly curled green dragon with orange wings; row 5 white unicorn head with golden horn and pink mane, friendly translucent blue white ghost, sitting black cat with green eyes, blue genie swirling from golden lamp, smiling green frog; row 6 wooden lute, elderly wizard in blue pointy hat, princess with golden crown and pink dress, crooked wooden magic wand with glowing star, small golden compass. Orthographic icon illustration with each item completely visible, consistent scale. No UI, no logo. The atlas will be sampled at exact grid cell coordinates by a game engine; keep exact regular 5x6 layout."
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Stone.png",
+      "prompt": "Use case: stylized-concept. Production game texture: a seamless square top-down albedo texture of golden sandstone cobblestones for an illustrated magical labyrinth board game. Very small irregular rounded polygonal honey-gold stones packed closely, dark thin umber mortar lines, ochre and cream edge highlights, tiny natural cracks and subtle speckles, soft hand-painted detail. Gentle irregularity, no perspective, no large blocks, no directional shadows, no objects, no paths, no letters, no symbols, no border. Around 18 stones across the square. Warm honey golden color, lively but refined European family board-game illustration. Tileable at all edges. Flat orthographic overhead material scan, beautifully hand-painted, not photographic."
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Cloth.png",
+      "prompt": "Use case: stylized-concept. Production game texture, square 2048x2048: top-down view of a luxurious deep royal blue board-game cloth mat with an ornate decorative turquoise and antique gold border. Center 80 percent mostly clear subtly mottled woven blue velvet with extremely faint tiny stars and discreet spiral filigree. Border hugs all four edges in an elegant symmetric storybook vine pattern, gold corner ornaments, little teal curling leaves. No game board, no tiles, no objects, no lettering or logo. Flat orthographic overhead material, illustrated hand-painted premium magical family game style, fine detail, bright saturated blue, turquoise and gold, no perspective, no shadows. Beautiful tactile fabric rather than a UI screen."
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Treasures-padded.png",
+      "role": "Layout-corrected atlas; individual UV regions in treasure-regions.json",
+      "prompt": "Preserve exactly the same thirty objects, same order, illustration style and colors. Correct layout for game-engine sprite slicing, five columns and six rows, extra transparent padding, no gridlines or text."
+    }
+  ],
+  "sounds": {
+    "author": "Kenney",
+    "license": "CC0",
+    "original": "https://kenney.nl/assets/interface-sounds",
+    "mirror": "https://cc0-sounds.exi.software/download/kenney_interfacesounds/"
+  },
+  "models": {
+    "author": "Project-authored procedural sculpted meshes",
+    "implementation": [
+      "Miniatures.cs",
+      "TableEnvironment.cs"
+    ],
+    "externalCharacterModelsUsed": false
+  },
+  "music": {
+    "author": "RandomMind",
+    "title": "The Old Tower Inn",
+    "license": "CC0",
+    "source": "https://opengameart.org/content/medieval-the-old-tower-inn",
+    "file": "Unity/Assets/Resources/Audio/OldTowerInn.wav"
+  }
+}

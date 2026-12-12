@@ -1,0 +1,1209 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "Unity/Assets/Editor/Build.cs",
+      "sha256": "8570f36f5c5126f0cb2e8f096e8a146158ae052e9ad3942810e8a94f1a125e1f"
+    },
+    {
+      "path": "Unity/Assets/Editor/Build.cs.meta",
+      "sha256": "508868335282d015064d30963736f451d064cf6f80eaae3bef473502ab61d9be"
+    },
+    {
+      "path": "Unity/Assets/Editor.meta",
+      "sha256": "cd31802c652d0a6338acb0d42fc2a5e593cb09339892ab53033888e15f8c4b02"
+    },
+    {
+      "path": "Unity/Assets/link.xml",
+      "sha256": "37a63155a0b3122877270347ed69aa731dea76d0097b432f2dfee38862aa4a6f"
+    },
+    {
+      "path": "Unity/Assets/link.xml.meta",
+      "sha256": "064ea74dec093852779b7079f2add1f2bc91373468c4edc1267029687b1dcba0"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIcon.png",
+      "sha256": "44ef579339a541921bb1b9fbcf1eccc93784d1be0286ee15587e5f33c20e0234"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIcon.png.meta",
+      "sha256": "49937a5e43e06a07d0bb2d202f278045c1fb71e1b89d9795a811c7aba951e078"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIconBackground.png",
+      "sha256": "55e8d60d0dd9723678d12498a2fef2075d7a3a22f0717d180b4e77ee1b6f8097"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIconBackground.png.meta",
+      "sha256": "7110db9d02a41687ba3162d66d44ab6b82d179302f01a78a985aeaa929b0144e"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIconForeground.png",
+      "sha256": "678a03e3cd4609e4f6c1614af42efc30980531622dc38ea70c376d3f83fd31ea"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIconForeground.png.meta",
+      "sha256": "fe0d2876dca2c1ce4cde6e74c56b9755e96b90c7090cc16fefc8738a7e90272a"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIconMonochrome.png",
+      "sha256": "e45c4f71fc75a4927a65c76109d93437f23b55f4a519271a63d81b93b58187d0"
+    },
+    {
+      "path": "Unity/Assets/Resources/AppIconMonochrome.png.meta",
+      "sha256": "bca5d3fdf91a3b48a8564afb4074467adb2dee8f176a9ad9473216cb104d7469"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Score.ogg",
+      "sha256": "0bbaf20882c27f64c4d1654790521e1620cb272e12c1b7f03007dbc3de5627c1"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Score.ogg.meta",
+      "sha256": "8ee361e3f850b4d0585f97fe50a3ef46b145d84324136e53564648449ea0eb8c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-1.ogg",
+      "sha256": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-1.ogg.meta",
+      "sha256": "92998af305269e0e09a8ee5527c4ed6703e01d890ab9e9a48a9f23de44dd59b0"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-2.ogg",
+      "sha256": "903d5050718595e87864dd755643b476ab1a5533080dcc2dddc72570d33ba9f8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-2.ogg.meta",
+      "sha256": "57ce6b5247c0e387d9564ca09b3820562b43b5145c6f4bdd210470db31af1eee"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-3.ogg",
+      "sha256": "1d988631a6e5201ed1bb0d728f2e43a3ec79401258426858793598044ac95841"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-3.ogg.meta",
+      "sha256": "f2df2e3fb873aed8bbd198108f0322adee102f1513139577c9d3770359b75e96"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-4.ogg",
+      "sha256": "18e3ba713b7259605fd27cdc048085ed56cf86b32403f070b6cb125019f77183"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-place-4.ogg.meta",
+      "sha256": "1ef398f15869a94a10cf008934e428ef3690415dff053c8333dee8f1fe6ba3f4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-shove-1.ogg",
+      "sha256": "1ea667aa6795d5f14239192116ebcbd8f3f47eb1c7faaf2ec56844b9067b8b06"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-shove-1.ogg.meta",
+      "sha256": "461ab56048dbcaab3b428a9eaf6b02812abc580f0a75d898fbdb78be43960a24"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-shove-3.ogg",
+      "sha256": "399520d483a1466fcaa850b9c407b4edbd5c7f0cbdf17e84dea12e9636326d0d"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-shove-3.ogg.meta",
+      "sha256": "8a206a2848fac4e688631667280a78e016c7e22998f49cf980cd4288161ea355"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-slide-2.ogg",
+      "sha256": "e674a1679ec87b507047fe012d068ad2c412125f56186f0e732684705c2a6888"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-slide-2.ogg.meta",
+      "sha256": "3340e9fdeeac80576005c25b4060f6e970a3e0fad297ab2168a5e2c79d048ec4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-slide-3.ogg",
+      "sha256": "af2ab62656cb3df73316ce5771b8ee1111a840962b21607e3202151e7413c52c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/card-slide-3.ogg.meta",
+      "sha256": "508d13666a8183cda37f2154aadb18e47f3f5bb0ce82d3a3535ace1bbcf9c6af"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chip-lay-1.ogg",
+      "sha256": "4b2111252ccb64eed67f171e061053849cfbb29873536c03948646f244a3905c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chip-lay-1.ogg.meta",
+      "sha256": "ccd6b2de4f7c4b4b18e7e73df104c22564e990c99a05e4a966accea605e4245f"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chip-lay-2.ogg",
+      "sha256": "8ca8b2d450741c04ed7b4ba51ed3f73c2400c8b3dbe83b974be4fe4774a76712"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chip-lay-2.ogg.meta",
+      "sha256": "4d11cec080256e79086153ef004a0a0c0249dff211fda8051de503898955ec11"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chip-lay-3.ogg",
+      "sha256": "bf24ebb417b6279568800dffdb0205d3ec8854c7efe179e8964755a6341727aa"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chip-lay-3.ogg.meta",
+      "sha256": "e737078c3e1281ca5ca3b5523cc6d82817139ebdd1ad03dd23465f0000b064a4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chips-handle-1.ogg",
+      "sha256": "a2c495237fb0dc0dc96ccc2c9840572edd226e6459398ecb631c6c9f9e5408f0"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chips-handle-1.ogg.meta",
+      "sha256": "3af1d4651e96d09128ff5de1a2b608689aaee8d0c3b2df2ed61d8fce03960ddd"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chips-handle-2.ogg",
+      "sha256": "099b6d7d3a71e7d22171a93d124e7366e326d32eb85d718ba29abded8a49c329"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop/chips-handle-2.ogg.meta",
+      "sha256": "2546e1549fb99539ed9a77e40ed6883938ba1644a03a8469e43467f6203ed8cd"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio/Tabletop.meta",
+      "sha256": "478ad248405ab6ff56972c43e665a2875f6db1495b855657cadf2cdd7a8953b4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Audio.meta",
+      "sha256": "c055bf42909d2fe1ff99b50a4d0c17f25bfd948a8449895409f9131753a72205"
+    },
+    {
+      "path": "Unity/Assets/Resources/BaseSurface.mat",
+      "sha256": "61f2fec4271729ffa0a940eb5cebcd8e1e7ad18ff19580df695242171ab7c8a0"
+    },
+    {
+      "path": "Unity/Assets/Resources/BaseSurface.mat.meta",
+      "sha256": "9cd2a11d1a22d6d381487e01a65be27069dec031fcc634b3a19dd9dfd9f1ed8e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Characters.meta",
+      "sha256": "3baae926cef09b3398ebb5a4de3ae4133cb40b37798844ff4648ebd985d063f2"
+    },
+    {
+      "path": "Unity/Assets/Resources/Credits.txt",
+      "sha256": "37f56804ea828417bede38df6eb7d6bc1819c6d93c2f9d2f6ee39a326d07b50c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Credits.txt.meta",
+      "sha256": "22395f8acd448c545a47ff718dd7a809c4457e74f58b97f9c16da82b406851db"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/banner.fbx",
+      "sha256": "6a810bca6cedac53a4319884b5a1ac35c962618aecdb2378cee5338f60e5fdbf"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/banner.fbx.meta",
+      "sha256": "c22604feae3232362d18e56169141031c62d296a8474f33bc76cb2d389086d48"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/barrel.fbx",
+      "sha256": "f13f901ae07c3183a4716689869aebbb487d67d7d5676afc00f6e5f73e168f97"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/barrel.fbx.meta",
+      "sha256": "512daffbceb2926703b4c322aa42764dff6ecaa72484620cc582bdec0f97cd4d"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/chair.fbx",
+      "sha256": "87bfe45a973a4e060278ded0caeaf3c550acc2b65323550b2d50b51f2807b885"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/chair.fbx.meta",
+      "sha256": "b24f17c99777a9da22614dee23c172a6f8bde5fee5dcf8b4c567570a1cc09c85"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/character-human.fbx",
+      "sha256": "d36b8e483d238777bec13df3883492e35e12938cf8699d2ebce825a052b85c29"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/character-human.fbx.meta",
+      "sha256": "e3b818023003c3792f807c93b276eaae15508e00b90fbfd3c93ca094affdee2c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/character-orc.fbx",
+      "sha256": "5370a1f3fdfedc3ee5edd847319423dd2a4697cd3e257800efdb385ea74d8d92"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/character-orc.fbx.meta",
+      "sha256": "5f896b5a45fc8217ea642f8af0059064e24428cf19ce2804e7640dac8f0f3b15"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/chest.fbx",
+      "sha256": "bfab9f2623544ce480159b57db45db2a14d71e0b4a8971f2b55be44212857ac4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/chest.fbx.meta",
+      "sha256": "ff033bf5c3d590132ec098865cf8f8dd646a424b2ac4614de1235c7bb4e2aa61"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/coin.fbx",
+      "sha256": "9cae80180de20b04231e0d3409ab25eb4859f0bedff86b39c3f04bda9310dc0f"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/coin.fbx.meta",
+      "sha256": "2c96cde1b59acd85d2c309da81e98540c37ab8abd0225cbcb43330e83c13b61d"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/column.fbx",
+      "sha256": "b078ec4e352c3f8a87ce8028c2673ea719febdfd1498a407ee8d87fd19832b13"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/column.fbx.meta",
+      "sha256": "e7c2de95f4b34f88a10e831b09f581eb35362a8afaa919d0eabd905bad2975b7"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/dirt.fbx",
+      "sha256": "2c0163aede24f9752ba8ba75222e7d63e2eb619267e0495ecb341a0082035069"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/dirt.fbx.meta",
+      "sha256": "6b98ace14f960bc6e387803c2a7516ca69a9e23073e6430c5409459f890ab5fe"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/floor-detail.fbx",
+      "sha256": "6b2ee5a35cc83ef6746436e6f4d469341db47244cdaa082fa31d5564d6d34551"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/floor-detail.fbx.meta",
+      "sha256": "49c04896ae1c14b432dae6848f6bed205701c12a38b214da4855ad52c79f049b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/floor.fbx",
+      "sha256": "b6c496ab4e6356aa439adf9b266b6e5f8f34ad2d3e235d735e1b4486d3dafcb4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/floor.fbx.meta",
+      "sha256": "bb31d6d3c9b44607240793343f6d4cec33b7fe9df74e3625de70a150628effcc"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/gate.fbx",
+      "sha256": "f1c422874f1af29089e0c61d9c6ac720981d5af14540905dfdbbb712c0878b98"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/gate.fbx.meta",
+      "sha256": "70032739bdb39a0db9c5261476127d250a592334f61e69197a8fb597517b18e9"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/key.fbx",
+      "sha256": "d62f098bfc1f406fc40d9ba54f3ff7b13d09e3bbe5c9d97da894dd579a083cb6"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/key.fbx.meta",
+      "sha256": "fd675e08e2f153dd7f6ce8c4317ca43ee2a4b846297ccac09182768d44b26e47"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/License.txt",
+      "sha256": "f8b470068a1c043854101c9ff7161d376ba02c36239da3c1dbdfa928b08444b6"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/License.txt.meta",
+      "sha256": "1939f3d952a24009f3034729a750bffbdca145ca9d2886d6228888707bbff759"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/pot.fbx",
+      "sha256": "34e3e235ec1514fc8ead2ced8b18ea5699a5aa46decdb7d974748ff8b94e781e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/pot.fbx.meta",
+      "sha256": "b75524c857d5f7200058f884b904913a1f6c8c095139cd58aaa698c6e856cf34"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/potion.fbx",
+      "sha256": "351396c73efdab5d7dc3c29d58d2e53d658069656c958768d054aea3d782f0cd"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/potion.fbx.meta",
+      "sha256": "407f5c8b8eb35e6e244c53f2223eaf6cac0344e58a408d28d2285186b27b5f25"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/rocks.fbx",
+      "sha256": "135dbf6bd9a31f3850ddbafb3a5597ffa81aac61d92822150dcd9f0aaaa39408"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/rocks.fbx.meta",
+      "sha256": "e116ef46a94f380a1c020a25c6a21ec0c878bb42397be9fdf3a95719e755a9ce"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/shield-rectangle.fbx",
+      "sha256": "661e352628ad41965e203b095a563397884c2937b23c35600f72ab89c55d8a3d"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/shield-rectangle.fbx.meta",
+      "sha256": "92241a3d0b1f6740303f72f7019dec43bfca90f2b9356a55edfa3eee49afa519"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/shield-round.fbx",
+      "sha256": "d5cc44fae1edb364b09c7a5f04e13d65313ee11829ccb387367d83a4902149bc"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/shield-round.fbx.meta",
+      "sha256": "82792347eea2fe75b1c66b5870bf3f4bc5a4985173a86ce83067e20edc1f666c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/stairs.fbx",
+      "sha256": "c803b29fbc4746cf391e4b3784a53e8f1ebd4f86c7270e3e4c7ac543e89cc9a8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/stairs.fbx.meta",
+      "sha256": "de9814cefc776f6b236e0b122201b2d287ddee6fa9ca7bd7622ec97f95efd4cb"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/stones.fbx",
+      "sha256": "2af5093a1724c929216c6e28266096ed40a1f5b7562a2eb6045e2c0cecb00be0"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/stones.fbx.meta",
+      "sha256": "b59823d0efa12062ceaf499c7cdddc7311fd7f43dc57f047a42cbb12d809843e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/table.fbx",
+      "sha256": "45ed467b014bbb7b0d8708e176b13f1d9a54c6a221de8fe753960753a91877f8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/table.fbx.meta",
+      "sha256": "99d3b59f3510bc84bc853cb574300dd49772c575d4613c94c4442f360e8aa19f"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/Textures/colormap.png",
+      "sha256": "bc492d755caf9e64924447f065681be0d5438a33cd0acddc72f3d00fd75893be"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/Textures/colormap.png.meta",
+      "sha256": "63f28bfbb523bea8fcf490c23ff6b8d371dff0707e83e84db9376b56faedcf1d"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/Textures.meta",
+      "sha256": "5c8182fc9cbab81efb386c96b4ed001fe243d90aab4bb4aa6956f21d36c2e1c8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/trap.fbx",
+      "sha256": "52efc9551a6ed93d6303b41d63fce5b912eaf76a5b02a6a1cfb77bd8b1696764"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/trap.fbx.meta",
+      "sha256": "fbf91a1393be7d172d5518be9dc8702c05c36f3eb88d3d5e8b7793868df322e5"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall-half.fbx",
+      "sha256": "5839f5416c05db1fea7b818f1a7ef4293deeb2f738d113ef3395aa7c5cdb3bff"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall-half.fbx.meta",
+      "sha256": "26306fc15c2ba33f63d0d47cf1dcdebc405a64e83d403a9b6482eb476680f5ba"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall-narrow.fbx",
+      "sha256": "64e80ba35cf46dbe0176d0dfd15d3223f8601e1360416ba9442bb224791fdcb7"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall-narrow.fbx.meta",
+      "sha256": "29b510f3b841af15848c9336f6590f67e3681cb94735203e5454ba61304aa529"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall-opening.fbx",
+      "sha256": "e1d369a68d8de224deccc1717fcf51c586e032d3e4911c19d0e7b51b5dd2daf1"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall-opening.fbx.meta",
+      "sha256": "24e09ae779c9cbc19989f6cec5d37bc69a1e5c509569f9fc7572098ee18e8254"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall.fbx",
+      "sha256": "e8be88e1a59a98b6f47726b708397e177e1e5f31727a54b4e10e53185a94c87c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wall.fbx.meta",
+      "sha256": "a1bc8a3b23778e48dcff518d417ac98e1f068e5d9463bc617fd9f0dcc7679df6"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/weapon-spear.fbx",
+      "sha256": "eff84de66f3ed4faa289f25e42469aedbc0f4fdb73f7e2fa43d08cb586b00d54"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/weapon-spear.fbx.meta",
+      "sha256": "447ea7f3f496c8fd80d5b76360593b2bed638b29dc75fc34562140254e363e01"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/weapon-sword.fbx",
+      "sha256": "554e8111488b5263d007eb7e16c2ce7618f2fa165486a19f88c20207e92e9112"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/weapon-sword.fbx.meta",
+      "sha256": "cf5a2ef8f0a2a2c05bd60c8e1b6cbd7fd5bdd222e07eab358d98204658e90a43"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wood-structure.fbx",
+      "sha256": "e55009f1bb93a9b26b406daa263e9d9ee98fc5e96f07027f53bd1cf94f258549"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wood-structure.fbx.meta",
+      "sha256": "4c88e3fc98ef184b94b935197fc40d2f1e426ca1445b658ad4ac32bc911e315e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wood-support.fbx",
+      "sha256": "4cedb00a5b43e2c5fcc16fa67c7dfd201c894d46a5e0855f7b7c18f472e3a151"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon/wood-support.fbx.meta",
+      "sha256": "2e5e4ebfcd19d759a7af9f7daf3ab6c48e6848f286400b64ac1912df1dc63bcb"
+    },
+    {
+      "path": "Unity/Assets/Resources/Dungeon.meta",
+      "sha256": "52d56d3c6297fe025eed45875b3fc8c3a6d8a977b8965683a9c4ffaff4b2040c"
+    },
+    {
+      "path": "Unity/Assets/Resources/FlameSurface.mat",
+      "sha256": "26601ccf386b91cf8a82c6337487814e455a8c6e815bfeaebc7cc7f81f7098e6"
+    },
+    {
+      "path": "Unity/Assets/Resources/FlameSurface.mat.meta",
+      "sha256": "74f1ffbb0b6540a1261beb5df016c3b4c5baa6682b8ff22bc99178147c18ec3d"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/Body.ttf",
+      "sha256": "b4c632e3cdf9acc7f28758fb5a323c8524d7fc6660d46904d9b6cbe2809c419c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/Body.ttf.meta",
+      "sha256": "1a63eba3e6525dfaee1ef66825b001f14eb3fbf307ea068a598ccdd94e1cb104"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/Cinzel-OFL.txt",
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/Cinzel-OFL.txt.meta",
+      "sha256": "66e92f65cc05ced689c4141d405b3d17c680d11aed589a0957be5d64724334d2"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/LICENSE.txt",
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/LICENSE.txt.meta",
+      "sha256": "c87da10495faa8ecebdcb291b0a9b8da61a7ebe675b7210d7b829c9d3daf418b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/Title.ttf",
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts/Title.ttf.meta",
+      "sha256": "450e342409072cb796c4531e426456883637cb5444f1c8b71d0cd87e40a2039c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Fonts.meta",
+      "sha256": "0603e9e80f17d0be0b2b62125add5faed6897cfcc129ed97d217aa78799332c1"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/0.png",
+      "sha256": "afbe9a67b7ac3f2645e01cd1e6e31da63e217c60e65ec2e79e1fb2acf1a27d35"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/0.png.meta",
+      "sha256": "d8eef504dcdc9154b814daad0c408f66ed10401644c1446e2f89403c85f65723"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/1.png",
+      "sha256": "0d6ee84849a08fea169f1b0a6fa86d588bf9397975d5096ee9175d70d2519dd5"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/1.png.meta",
+      "sha256": "33f31e7f78fc2ffbb2bfed2698a1dabaf716d1f8f9d8382ddc2e795c2a0693b3"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/10.png",
+      "sha256": "83712821dc9ef144a41445e59cf5d6521132b1303ff460a2253ce0d1ed64e55b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/10.png.meta",
+      "sha256": "efea0f71cce31a62336c76149b8b2bef4f5fe32310dddb66cdacf58c8308ab59"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/11.png",
+      "sha256": "e0957f795e5a7c26d8d168f2d9f6e5307f88c3c3b90bfa56180893ccdf42f02a"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/11.png.meta",
+      "sha256": "c5e78f6a95fa9e2bb38809f32c006df8239fbf4be7795acc1fa0459575d4775a"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/12.png",
+      "sha256": "96b510d7c1be8a37be7b30de55f0b5c5d2e356cc9cb1ded80843e780711376a4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/12.png.meta",
+      "sha256": "d06a45f3dd7a9479239ef977215bbb9a626d8a56ca3b8ac17c96dd35ad7361a4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/13.png",
+      "sha256": "2ed967c6fc9df4b69d357f41b51a03f9da55f999d8a5ad555e289bc850fe3540"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/13.png.meta",
+      "sha256": "ed6693d0c0bfd46057a87796410179952585f7c96eb7767f7fed9b8db906d201"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/14.png",
+      "sha256": "5c2ffc3fc9465bf99a7f1b1b5614b24fca36dcf029189a9dcfd10e9142212f76"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/14.png.meta",
+      "sha256": "cd7a78d1768842bc4689c8ab3c9eb1e8e906989ff373373aa0aa7226fecb65e8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/15.png",
+      "sha256": "3681d2ead44b6f26f60af13dbafedb8f4cadb6c4da863922f43269b3a3a4c315"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/15.png.meta",
+      "sha256": "f7e469e605a644698331f85a2533b376310d4a30e25d13efa9f9c34764fbaece"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/16.png",
+      "sha256": "43d549c84f23cdee137116d77258aab75275ac83a74a2e800ea15e43c2d90ec0"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/16.png.meta",
+      "sha256": "40594e52d2cf3909a17c7ceafccb084c374e22bbb597e5caff876f9cd0f8d04a"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/17.png",
+      "sha256": "de550f077d35d2a5506e6c08ca4637ccde44c1b35383603a97e634c6d8f92390"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/17.png.meta",
+      "sha256": "950f919a7ab99d8b860d843f91de09050affffbb293dd9dbf249275c8ee85519"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/18.png",
+      "sha256": "0381961c833fb419eac25db3f6d1644e9218fba839154de076a438a83a4185e8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/18.png.meta",
+      "sha256": "8b67201e4dc31fbaa168f1a8569022d6e0cc3278097114f6cbe77d647fc4fe65"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/19.png",
+      "sha256": "38aff2fb6c5797bb154055a2fd7ee747a51d7138d767824e73d972e6af26c3a8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/19.png.meta",
+      "sha256": "f9e1931d90d4a65ba27d71ce2f2c41028691201df8940db5d98fbf90ca30e673"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/2.png",
+      "sha256": "ca703282bc0777761a426c03daaf23d7baf7a8dbe89477de116ded21a23b3802"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/2.png.meta",
+      "sha256": "27135ccf3b9e888b54d6cefa7e1721035589145ca4863039faabf5e6b41f28b9"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/20.png",
+      "sha256": "114a4c5e6f165f0d873f1d448bb92b9e50a51e9f6ee445ba633b57adf52d1f8a"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/20.png.meta",
+      "sha256": "d6944d1c728d67b00c97002ffe16735328afd5d653cc4df53f6119f5ca8417c2"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/21.png",
+      "sha256": "0a4d44e713d5d5baf9da4b0a68ed79bc84291416ca5c6093064c331f4aabca4b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/21.png.meta",
+      "sha256": "707c5165fd024efdf15b8c546e8836dd7d7b3f4d691df3aa7cf593d34589475e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/22.png",
+      "sha256": "b1df039d10910df21db3a1e3c3321b837f76c01323a7663ebbc1df9905c87599"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/22.png.meta",
+      "sha256": "6a7f106f8a5f9da3b2d5ead09f272b24e720ff3132a2a7bdd81d100ee5490536"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/23.png",
+      "sha256": "09dbd97723ff1f1994099733d408aa704b868161786c709b5435a6b3ce626655"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/23.png.meta",
+      "sha256": "d5e9ba6165d97228d6f4c470f112ddd34bb8f242894968ee33682d3bce17a6ce"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/24.png",
+      "sha256": "91a50a9eb4122fa457e431ca91833bcf32a2e5da6153dda8611a5c61781da31b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/24.png.meta",
+      "sha256": "0a458d2bbf7ae09e189fec12ac94a073cb4d410dbbb0ca7ce50044f3e7b415b4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/25.png",
+      "sha256": "fc7caeadabd7696caa04a4b0f42362cd2f7b9d3184adc54775d88b756bc86a16"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/25.png.meta",
+      "sha256": "0662f36b899cabdd93592cb3447ee514c3528cd12ae3ed31c23d41c7ff9c56ad"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/26.png",
+      "sha256": "09dbd97723ff1f1994099733d408aa704b868161786c709b5435a6b3ce626655"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/26.png.meta",
+      "sha256": "81bb03f1ec7ac993ce010856be48598b174ec1f982aef61c1a3c8e30394d50af"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/27.png",
+      "sha256": "0e5eb9874e6b8e2f57f8277e8828c3c021a82b3d33a309e8b26de6fb4cddeefd"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/27.png.meta",
+      "sha256": "1a3764ed33ee94ed5d00d00a55e1ae7c3d4aef0afae68868267d30f46e7c9f15"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/28.png",
+      "sha256": "18f1ee1c57a07e443014e4b80d1a745b9982998d819013f48ea1be3edf9c4625"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/28.png.meta",
+      "sha256": "5f8f7e2ef96ba3cc3c0565f12c5cfbd1c7425b2358880b20de2d3ba38132cddc"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/3.png",
+      "sha256": "baeb2acf489e2ee91dbadb6a56f2f1e14437a182b34cd0e862f5637c268fe55e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/3.png.meta",
+      "sha256": "78fc094520c112f1a1db9859bde9d69b2660d10fe2059886eaa82633814d1ae4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/4.png",
+      "sha256": "2398592060d5c1e90624aa4606c9065d02218d269a93cddcfe48daef9744d6ba"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/4.png.meta",
+      "sha256": "534a913e6872756be981acbd92caccfe71cbf9a64bef748e5076b186aaecc8e4"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/5.png",
+      "sha256": "4e7ed4ad49c50984490f317d2601e05640da89187a450054ff7213233ef43068"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/5.png.meta",
+      "sha256": "509926c189e8ba37d9dfb2dd07493a110aef8a51070682fcc3e1d2695e958fea"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/6.png",
+      "sha256": "fddfa73632d0fe9a0b4476f75cc1f78c5e11f09c1304244d3bffcf23a350884c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/6.png.meta",
+      "sha256": "7176a254f340f8d25db2ac73ed20f54ed0445acd101d70d7d98096bd5d573c33"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/7.png",
+      "sha256": "bc72c27a3fe069a17d5521aba4ad1e22d6dabebf34f9cde7e04c184a6b88955c"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/7.png.meta",
+      "sha256": "5f6fce5745d0a8d184496a2dc51da3aa0c2d5079497dbcd7fb54bb9a6c457a4f"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/8.png",
+      "sha256": "64fd35bf50e6195800a61d1f023084b08b59ae0cd21a37d6fb84cba247db6bce"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/8.png.meta",
+      "sha256": "39f036f4840a9d076a44a792c15caf26cc376166524fad8aabbb8363d2b0be1a"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/9.png",
+      "sha256": "2a0faadcc44dc76fba2c466cf5555bc13f44c80519054d4f2be4ee7e4ec616f9"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons/9.png.meta",
+      "sha256": "67bc471566b0b88a2f996dd3001105ece254c84e507e4875151bf961510baa9f"
+    },
+    {
+      "path": "Unity/Assets/Resources/Icons.meta",
+      "sha256": "53924903fe05ce3553d711c310bbe042126162d9c9f7c0ee86c4ccbbd718a3d6"
+    },
+    {
+      "path": "Unity/Assets/Resources/IconSurface.mat",
+      "sha256": "d8b4fd369fcf4b6f94219731c419f90db802adba69baaa6560e9ac55bc5d7471"
+    },
+    {
+      "path": "Unity/Assets/Resources/IconSurface.mat.meta",
+      "sha256": "90f77640c5ae6622b7d7f2b06123a5df3086427cf53a4151c986328d26890ffb"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/ClassicTreasures.png",
+      "sha256": "d507c7c22d50b266212601d95390318d30e13ae46b3238065150602a869842e0"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/ClassicTreasures.png.meta",
+      "sha256": "2034158f79098e2f55d2a61d2b0b5af745e25ff524de72da8f400a6c8adc6e22"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Cloth.png",
+      "sha256": "8d8526424c6f4dccc4fe488e636c9f88de3dde1b4a3d174789d3dd883a4cb93b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Cloth.png.meta",
+      "sha256": "f3dab12ee95e138ddb81085b053f4e1c40d8c543044367fdeff12e89953cf44f"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Stone.png",
+      "sha256": "128d8946347f3c80052945f5dd5ae331690e20c1b9130a8c58d281af1ea0e70e"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Stone.png.meta",
+      "sha256": "aedac768ba88e4f2dff25e522bb47324eb16b41345aad42a4193aba57733bb09"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Treasures-padded.png",
+      "sha256": "c620804f84148e0d17ff21d07145cd43718334f51f7f18973f4f2c5a3c148bf8"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Treasures-padded.png.meta",
+      "sha256": "9b39065f816c9ba1b7a9d8464d125a788fac91fb5a00ff679c5e2775896c25cd"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Treasures.png",
+      "sha256": "262f0588e3eb8d6703f6fc6ac7e2b0566b61eb08ec61bfc97283f18c3f8af169"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Treasures.png.meta",
+      "sha256": "19c7524a3cf0e8ad582fe54fe8d231a0dd9bfef4124beb1a521d22e2653c62b5"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Wood.png",
+      "sha256": "b1be3c5407ebdd5329aed0a8f19f8e44a8ffe39c01c193acaefb1b9a001ef483"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated/Wood.png.meta",
+      "sha256": "93c2b1c281ed1c75fa028edb462310857a2d2bd9eb798aa7c1ec700d854cc1a3"
+    },
+    {
+      "path": "Unity/Assets/Resources/Illustrated.meta",
+      "sha256": "3bb512125b92287125875f9802e5a9232adb7837a0c1e53bf37be570c4994f3b"
+    },
+    {
+      "path": "Unity/Assets/Resources/Interface/Parchment.png",
+      "sha256": "26969c9a43e8e5acd68ebe59dc6b935adca30346e69fd9901293347d79c8fa2a"
+    },
+    {
+      "path": "Unity/Assets/Resources/Interface/Parchment.png.meta",
+      "sha256": "1421d4a7ccc3f1ef43c3d19b32fb506f27f5f03612a3e78a1c1b7c16a0319b33"
+    },
+    {
+      "path": "Unity/Assets/Resources/Interface.meta",
+      "sha256": "694c0542fed1ad1635bdbff12d7d38570465d4ca86032da481fdf60266d54e8d"
+    },
+    {
+      "path": "Unity/Assets/Resources.meta",
+      "sha256": "ae741debc8ab61d52eb9cf5808cd6bf3d1880576042f345dabe3768db38ce799"
+    },
+    {
+      "path": "Unity/Assets/Scenes/Labyrinth.unity",
+      "sha256": "1e4d3517d23750d2470a70d35343e19f34e3cf209416bc0d169ab73601fc5044"
+    },
+    {
+      "path": "Unity/Assets/Scenes/Labyrinth.unity.meta",
+      "sha256": "f8169e624d665818d12c472c7583a76c6c24614166cd9493e9b07910bc4fa5a6"
+    },
+    {
+      "path": "Unity/Assets/Scenes.meta",
+      "sha256": "b309b94f48434e1e4c502745d3c9af36648aefc2fea20563ebf411c2fdd00f63"
+    },
+    {
+      "path": "Unity/Assets/Scripts/BeginnerOpponent.cs",
+      "sha256": "129bdc0361ad2f783be552377cbea78e07faad8c3e406e9cbf5dab6c459e3fbe"
+    },
+    {
+      "path": "Unity/Assets/Scripts/BeginnerOpponent.cs.meta",
+      "sha256": "0dd8b6a2d54591ea15e14a1ade37955e3f1240d3df24628f844f720cf78bdd35"
+    },
+    {
+      "path": "Unity/Assets/Scripts/BoardCameraRig.cs",
+      "sha256": "40a4e15b85ef18d3fe950ae48c423848202b67879927dabfce7ebaa564cbc7e1"
+    },
+    {
+      "path": "Unity/Assets/Scripts/BoardCameraRig.cs.meta",
+      "sha256": "480a194ca99320ea03346eb5af79c4b371b6834a8d6487c62f212d907460c428"
+    },
+    {
+      "path": "Unity/Assets/Scripts/CandleFlame.cs",
+      "sha256": "81aa269709a480f650ffa9d6f53c507942289d8d8d48e0ec840e670c98d4f7dc"
+    },
+    {
+      "path": "Unity/Assets/Scripts/CandleFlame.cs.meta",
+      "sha256": "0585cfb73929204d9be91278c7b230b26939c2243285f3dcc9d9f2585e6a753d"
+    },
+    {
+      "path": "Unity/Assets/Scripts/CardPresentation.cs",
+      "sha256": "206fce5572e858fa5b206c52485aec588ebe18bdb39fd01c0e337496bd91cbc7"
+    },
+    {
+      "path": "Unity/Assets/Scripts/CardPresentation.cs.meta",
+      "sha256": "392b0fc8d0fd2552488c168190c8b3003ccbb97873653882ba06be8d38b7d70a"
+    },
+    {
+      "path": "Unity/Assets/Scripts/FigureAnimation.cs",
+      "sha256": "ff5950e02fcb425015a3261329715eda9f5c3e91cb28dea9039e25719a76c262"
+    },
+    {
+      "path": "Unity/Assets/Scripts/FigureAnimation.cs.meta",
+      "sha256": "121468ba0f842619859c1ed931b7b147c259485c8bec62ad10b08d4f7047864e"
+    },
+    {
+      "path": "Unity/Assets/Scripts/GameAudio.cs",
+      "sha256": "d8008f83175fe939303b9c0767e18df417966f26effefc974d0014993c39d096"
+    },
+    {
+      "path": "Unity/Assets/Scripts/GameAudio.cs.meta",
+      "sha256": "c2bfadaf0e102203e54100a2d1ee82a062755c601d499eba0f9b1695f5d79ece"
+    },
+    {
+      "path": "Unity/Assets/Scripts/GamePresentation.cs",
+      "sha256": "24e0076a81e253b9e18d39cc635916ecd068f2042d5aa14429b8e3a42961beff"
+    },
+    {
+      "path": "Unity/Assets/Scripts/GamePresentation.cs.meta",
+      "sha256": "f953850dbbdfbb3e24aff1ead17e7901de1092a307f8aea50b5422582ee09965"
+    },
+    {
+      "path": "Unity/Assets/Scripts/GestureDirectionProof.cs",
+      "sha256": "e6e469d4db05a850e0b6d5c32018e411fea5806a5d33fd7b3d6ab192f51c47e7"
+    },
+    {
+      "path": "Unity/Assets/Scripts/GestureDirectionProof.cs.meta",
+      "sha256": "ae658f8e910357d3cf91ae6141ad67ebecafaaf1e09ea9978d732732a77242ca"
+    },
+    {
+      "path": "Unity/Assets/Scripts/Illustration.cs",
+      "sha256": "1eb669c36e74e3413a0a8cff0eab1bef6587a98254b71297e49dc1c7527a1e85"
+    },
+    {
+      "path": "Unity/Assets/Scripts/Illustration.cs.meta",
+      "sha256": "1473c51bbe443e19636d52e9f2a1b80b778d00edd2328c3da11f48498a31b9f7"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeApp.cs",
+      "sha256": "e3527c6a399c8e6df8e5671cda93af77a7370ec5e50db8a06f69602b12fc747d"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeApp.cs.meta",
+      "sha256": "5c99e22eba374350f9787f4fd84801e11144faac09e4b86ba49f4a4c17d9d48b"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeArt.cs",
+      "sha256": "ef213dd44bc6aa950479246949eb5e702e92360ad8bf79ea75964326ae70269f"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeArt.cs.meta",
+      "sha256": "a13460bc79be87cb957bea3f6d4d666384b1dfc6ba9fb10a26bfd9259e629662"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeBoard.cs",
+      "sha256": "18de5d81c07287a20fada1a9e762ff871d94d0514295bd1ececa4cfcc5f7252c"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeBoard.cs.meta",
+      "sha256": "f148a41faeb525ea77576a642fedb4d02df5e0e300648640c9a46449b6727e0a"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeRules.cs",
+      "sha256": "b84e4c18745b9e649808206dcbbcb41a37f0565b532f962a34f6abfd6eadf355"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MazeRules.cs.meta",
+      "sha256": "7a41df66fe6ab70edac2e8e33a25ffed09adb5583bf868cdc856a49de3f6612b"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MenuPresentation.cs",
+      "sha256": "9cb205da201a6d5c3b47a626ba9c70b7cbf5dea20af094e8c9a7f595419d9b3e"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MenuPresentation.cs.meta",
+      "sha256": "cb545907e152c70998ec99984bce8da3d2d57ff9543dcd70f6b8f62c32f5d71e"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MiniatureLeg.cs",
+      "sha256": "f4e16cfa1df2f6315f9d29b046c00adcf02f1702edd9af66899fc1e5a548f507"
+    },
+    {
+      "path": "Unity/Assets/Scripts/MiniatureLeg.cs.meta",
+      "sha256": "5abf2a888c9a19c61e6dfc9c91a885262a1f6b114439138d84e1bd54d4640e8b"
+    },
+    {
+      "path": "Unity/Assets/Scripts/Miniatures.cs",
+      "sha256": "5025a3ce0430c6740480a9b6be377c5a044086027cbed380bf2d550cbe76ac8d"
+    },
+    {
+      "path": "Unity/Assets/Scripts/Miniatures.cs.meta",
+      "sha256": "d2f8c41ac12cb00d06d35269edd0890684cf4437164b56cf8304dc651ade5b68"
+    },
+    {
+      "path": "Unity/Assets/Scripts/PawnHighlight.cs",
+      "sha256": "2fc30824b230d8f08796d115f1b0cfcbe9fc490698a07a84519a177d8cf2758a"
+    },
+    {
+      "path": "Unity/Assets/Scripts/PawnHighlight.cs.meta",
+      "sha256": "6acf62aa63008c7c238b205d1669644a40d146ea97fb3b16c20cb24e94a3f509"
+    },
+    {
+      "path": "Unity/Assets/Scripts/PresentationProof.cs",
+      "sha256": "92beaf2ace4772719c2f16885202fde600eb8b80f61a9c697e984d8a77946c34"
+    },
+    {
+      "path": "Unity/Assets/Scripts/PresentationProof.cs.meta",
+      "sha256": "cf54283735c98ebb4d650a648416786875a271a10ebdf558d174312096901ce6"
+    },
+    {
+      "path": "Unity/Assets/Scripts/PresentationUI.cs",
+      "sha256": "7a0cc4ce39f133ed24ff6659647a65ae1d66c099822637c71fc973bb1da4242d"
+    },
+    {
+      "path": "Unity/Assets/Scripts/PresentationUI.cs.meta",
+      "sha256": "fab74834cba0bcf57ef3ae80a6f18f1dfa0587fd6bf040ed7c4bea7acd6a7898"
+    },
+    {
+      "path": "Unity/Assets/Scripts/ProofRunner.cs",
+      "sha256": "76c4abcce4e855e0ad1d85710ab89b096106c0d9ffbfd7220d41992f5b2003a4"
+    },
+    {
+      "path": "Unity/Assets/Scripts/ProofRunner.cs.meta",
+      "sha256": "3d32e5ac6886c36c57452b9af53da95ed8ddc40947f8dfde62cbfe427d011460"
+    },
+    {
+      "path": "Unity/Assets/Scripts/TableEnvironment.cs",
+      "sha256": "9a616ccb349a8cfe920c39947ce03b5e154c3bba09ee5377e99c260f81704b5c"
+    },
+    {
+      "path": "Unity/Assets/Scripts/TableEnvironment.cs.meta",
+      "sha256": "f6ae772ffedb1e550e2bf22ae478ece1b13377911be116cf0391d1860235755d"
+    },
+    {
+      "path": "Unity/Assets/Scripts/TreasureMotion.cs",
+      "sha256": "d20638df6854b784554b5d09bb73fc2ec0add355928ee8c319dfb0dac9ddcd2a"
+    },
+    {
+      "path": "Unity/Assets/Scripts/TreasureMotion.cs.meta",
+      "sha256": "fd222d0d5a92c18a484d73121f3572dbc1bed22a3ff292932061bdae7a907aaf"
+    },
+    {
+      "path": "Unity/Assets/Scripts/TreasureRegions.cs",
+      "sha256": "7330b9db6bea69f01e5d622d15266e5a90567c5e2ae09a0c9dbd310db371f432"
+    },
+    {
+      "path": "Unity/Assets/Scripts/TreasureRegions.cs.meta",
+      "sha256": "72316d1a78868d0fdb019cb09b1e74ee4b9a3c9c7235cb66e874b4ab417b7e5d"
+    },
+    {
+      "path": "Unity/Assets/Scripts/VisualEffects.cs",
+      "sha256": "cad184b4e1c1ee9338343972c3b83405cf9b113e6375760ef2625ac05f7f924e"
+    },
+    {
+      "path": "Unity/Assets/Scripts/VisualEffects.cs.meta",
+      "sha256": "e380440f29099e7a346ec36d552d3a0f015b7c3c4a48c4c6511e720f0e54a114"
+    },
+    {
+      "path": "Unity/Assets/Scripts.meta",
+      "sha256": "83659fadb6d5853f62c85ca3ba424a57b53d4af099b17880028a8ca64f21a5f6"
+    },
+    {
+      "path": "Unity/Assets/Shaders/CandleFlame.shader",
+      "sha256": "d1beb07f33026a595dc9e7472d2058434b2b943ec9758af4aef17a28daa8b08f"
+    },
+    {
+      "path": "Unity/Assets/Shaders/CandleFlame.shader.meta",
+      "sha256": "f85ad8f51d6bb48fa273ea3f3182eef52609ec1623e219d22164a093399be679"
+    },
+    {
+      "path": "Unity/Assets/Shaders/Token.shader",
+      "sha256": "b6cd8f74f003decbc1417a5287c8cd27c04adb96e10a12a489e5de80839698e2"
+    },
+    {
+      "path": "Unity/Assets/Shaders/Token.shader.meta",
+      "sha256": "8feeeef9ec8f502b09e36e8c699ee77d4ff38b9f883c6044504ec3287622df5f"
+    },
+    {
+      "path": "Unity/Assets/Shaders.meta",
+      "sha256": "bd682dc0e2aa18e7d49f0ad002d95e3af091ee10b32e9321db38aa56b09b151c"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/Cinzel-OFL.txt",
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/Cinzel-OFL.txt.meta",
+      "sha256": "0598eb2b3ee70faf578baa00485b0145711bb1db15fa48c1d30b502db43cfb40"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/DejaVu.txt",
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/DejaVu.txt.meta",
+      "sha256": "094e09d30040850d02132f3c548b53fe9918809d1f29daf805ce498365999787"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/Kenney-Casino.txt",
+      "sha256": "3d9c53acb6e236d760da14030f54bc53e1d8c2599f78470c36b96fddcde09221"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/Kenney-Casino.txt.meta",
+      "sha256": "60bd8975b8bf5b494cb085713871b0a5baf758fa2f44badaea4b6ce73737fbfd"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/Kenney-Dungeon.txt",
+      "sha256": "f8b470068a1c043854101c9ff7161d376ba02c36239da3c1dbdfa928b08444b6"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/Kenney-Dungeon.txt.meta",
+      "sha256": "15df45237f2d4c05b0353f68b55f2cf8acea9d57a2ba538b5db804ca8f8d2e95"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/README.txt",
+      "sha256": "4873d63e8329143085a746fff0cfdfaa6c7c4f50408c3fb9fe7ffeb592d80b62"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices/README.txt.meta",
+      "sha256": "658472f37853466dfdadd557bd1cee0f8c5681754f5f3e40b45ab0c45e6fa826"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets/ThirdPartyNotices.meta",
+      "sha256": "68afea2186458f7f1f778f592cc9a73c7b5abd696213c2945e7ed88a26796f96"
+    },
+    {
+      "path": "Unity/Assets/StreamingAssets.meta",
+      "sha256": "b1286dfc73d8dcbb2c132d0481dc4c5cee5dfe67574b0e3c7703ffad90358166"
+    },
+    {
+      "path": "Unity/Packages/manifest.json",
+      "sha256": "046a3a0088ed20148c7dcb472a94dd0a026614f943f8c01498ab31febfa2ebc3"
+    },
+    {
+      "path": "Unity/Packages/packages-lock.json",
+      "sha256": "6663b71950d776dc175051eba5394d528b645b98bedd1ea082fd7f520beea705"
+    },
+    {
+      "path": "Unity/ProjectSettings/AudioManager.asset",
+      "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729"
+    },
+    {
+      "path": "Unity/ProjectSettings/ClusterInputManager.asset",
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+    },
+    {
+      "path": "Unity/ProjectSettings/DynamicsManager.asset",
+      "sha256": "785919ec02924b9125bd572087d9e3ceb1844b1cceb3ff6144c1c1f56cd79047"
+    },
+    {
+      "path": "Unity/ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "547b4e3c9e5dffd26e7b36cc16124819a9b8fe8bb4c21d7e0a9b5332f6044871"
+    },
+    {
+      "path": "Unity/ProjectSettings/EditorSettings.asset",
+      "sha256": "48d17c11b729f54e6aa304dcb60c62cdeb56d0fed30a58d2428322523dcafb34"
+    },
+    {
+      "path": "Unity/ProjectSettings/GraphicsSettings.asset",
+      "sha256": "dabedf9d199ca8fb1c8be2fb20e1be187b2326022d475e8ac4ef56dfb4947435"
+    },
+    {
+      "path": "Unity/ProjectSettings/InputManager.asset",
+      "sha256": "d0f454ddb880912abcae92e3e12957a7446786ba89e24937e019ff3bbc0d4300"
+    },
+    {
+      "path": "Unity/ProjectSettings/MemorySettings.asset",
+      "sha256": "c91fc544ad801ad806b777cd5276175b8bc7d169c5806631ea205f75ae2f3193"
+    },
+    {
+      "path": "Unity/ProjectSettings/MultiplayerManager.asset",
+      "sha256": "b1bd740a5686523cabe9c0681e037b33908bd1765491b95a3c6af0f68f7d2fbc"
+    },
+    {
+      "path": "Unity/ProjectSettings/NavMeshAreas.asset",
+      "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658"
+    },
+    {
+      "path": "Unity/ProjectSettings/PackageManager.policy",
+      "sha256": "a1aa8217972514684a1a62a18d2f72b439d19fd3d461bbbec8ec6cbfaf525bfb"
+    },
+    {
+      "path": "Unity/ProjectSettings/PackageManagerSettings.asset",
+      "sha256": "bb23aeb2d6f49a316bac8b545ea2c1ae742c000fa3363152ecdde0d10e11da66"
+    },
+    {
+      "path": "Unity/ProjectSettings/Packages/com.unity.dedicated-server/ContentSelectionSettings.asset",
+      "sha256": "6e3b3ed3d04fd2567fce6eb7b44ac449e7071276d9881b5043c2ea464e1c0845"
+    },
+    {
+      "path": "Unity/ProjectSettings/Physics2DSettings.asset",
+      "sha256": "7280037ac908e26d4519825446c92c80a8520308016b171522760b535aadcbc0"
+    },
+    {
+      "path": "Unity/ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+      "sha256": "bedc5339a832c60dc3f11b84abc4f4384dbfa20b0cd9ad6c444b907e751fc35e"
+    },
+    {
+      "path": "Unity/ProjectSettings/PresetManager.asset",
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+    },
+    {
+      "path": "Unity/ProjectSettings/ProjectAuditorSettings.asset",
+      "sha256": "cd1e86592dc2960dd75591fa2ed726033eeee50bf4f7c8c40b093ef17f2cb02b"
+    },
+    {
+      "path": "Unity/ProjectSettings/ProjectSettings.asset",
+      "sha256": "da73e806a15a864e73ca9d02d5ca7f871c1d211bf2cf8f41b0e7262abb942eca"
+    },
+    {
+      "path": "Unity/ProjectSettings/ProjectVersion.txt",
+      "sha256": "77126327fffc1d484742fe0fb23d05bc8a9cccd30b8950231f554e7200ba5536"
+    },
+    {
+      "path": "Unity/ProjectSettings/QualitySettings.asset",
+      "sha256": "e6388ca5ff6c69554d21c9b727daae97e845cd6f35ad33a0754b90f745900b0a"
+    },
+    {
+      "path": "Unity/ProjectSettings/SceneTemplateSettings.json",
+      "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a"
+    },
+    {
+      "path": "Unity/ProjectSettings/TagManager.asset",
+      "sha256": "996628fdc904025b83606bbfbda4fe08c0bbe916475146110e77cdc2f22c2013"
+    },
+    {
+      "path": "Unity/ProjectSettings/TimeManager.asset",
+      "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287"
+    },
+    {
+      "path": "Unity/ProjectSettings/UIToolkitProjectSettings.asset",
+      "sha256": "2a3dfc8d3d533f2bb391d360bedfb829209e28e180e9a64675713421ad8b88c2"
+    },
+    {
+      "path": "Unity/ProjectSettings/UnityConnectSettings.asset",
+      "sha256": "428c3037cf3bfead2e21175d2c4cc6e260b51c9da25dc06516c40b75744939b4"
+    },
+    {
+      "path": "Unity/ProjectSettings/VersionControlSettings.asset",
+      "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b"
+    },
+    {
+      "path": "Unity/ProjectSettings/VFXManager.asset",
+      "sha256": "d2937fe93ff49c2ce60f888056b70ebc0a1df7dd5e22dab3fa41678c2a3f3858"
+    }
+  ]
+}

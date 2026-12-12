@@ -1,0 +1,234 @@
+[
+  {
+    "id": 0,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/jeweled-chalice.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "fcb65e7fb03cb40510ec342f67a15b74860069723ec58b254f21ddd09245927c"
+  },
+  {
+    "id": 1,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/broadsword.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "37eda3d1e9c41d2389ed28e163472672391df6bd4e02b6e36e8acc37087e5079"
+  },
+  {
+    "id": 2,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/swap-bag.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "9ef35ce3174f13edc1101f609fe089f4ab743c3af8efc946c57afad18b809d61"
+  },
+  {
+    "id": 3,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/key.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "75cf9a6bed52c98b1639efaccd181341a7e5c44e4139e899b7b604a94383f85d"
+  },
+  {
+    "id": 4,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/cut-diamond.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "cf1df0d727305bc033ca0c3b04872159658a907b7a5687ce683707b4b993f647"
+  },
+  {
+    "id": 5,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/visored-helm.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "e01c9f3989d8680677a2a71009fe44f9a79413e237cfce84698a1189eac1a5dd"
+  },
+  {
+    "id": 6,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/book-cover.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "b7b0b9a4c636125fbad2421d6d2c940bc8bdbc315283a10b7f7d1ab5a9e990c2"
+  },
+  {
+    "id": 7,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/crown.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "2cc6c5699d80caab294edeacc318b662bffd0c3a672fe34062d5ef0c37a35fb7"
+  },
+  {
+    "id": 8,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/locked-chest.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "d4a2124e86e071dfd8f6d8c007413ec6f4795104698bb3f49c5bfcc04a17e2a7"
+  },
+  {
+    "id": 9,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/candlebright.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "7f9919c4e4029f242af2c3947c761427f77256606e69564b3bb4c10e8335b4dd"
+  },
+  {
+    "id": 10,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/round-bottom-flask.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "dae89b103de819ad1a3cf6588fc59882952db5055c29183de86b93b00e5bdb33"
+  },
+  {
+    "id": 11,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/diamond-ring.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "91f94eb0d33045678c50d6887499a125a323a0bb0d5efde22c1c333c31d7a0ae"
+  },
+  {
+    "id": 12,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/carl-olsen/spider-alt.svg",
+    "author": "carl-olsen",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "28f28cec164884bb7db526ae7dac29d3acc7c16293ad5434c3e29952c35bfada"
+  },
+  {
+    "id": 13,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/rat.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "286284d7b43dd130350b1c801d81facf5764c0750ac06f27242544af8333f1e9"
+  },
+  {
+    "id": 14,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/beetle-shell.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "f7abb5b7f74532f3754d68d342adc9e6c8e4fd4a6c02e354156c2fd101e333dd"
+  },
+  {
+    "id": 15,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/owl.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "4cbb02da89fa5fac6ef53132585e722f404aa78722bb65c9c8fcc3ce29019128"
+  },
+  {
+    "id": 16,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/bat.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "2027c03f70d7138371723513836f220296d264656a037ad00df413a7b8b395ef"
+  },
+  {
+    "id": 17,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/gecko.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "537ab020575f950af2aa6e9283c50e88b0be6b021b5f6fb0e943ab2ac2652e5b"
+  },
+  {
+    "id": 18,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/dwarf-face.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "b658e4948f85701ee066ed49861213b03a3166579286c50340fee98967760869"
+  },
+  {
+    "id": 19,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/dragon-head.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "c14ad5d895d7fcc96859fac0e1a2878210f8da42293f1231aca2490a6e7f2177"
+  },
+  {
+    "id": 20,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/unicorn.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "c6be0e632ee82e0f4433e62f9093b250fec98a328a69f6eb3fc08199c98ba9e9"
+  },
+  {
+    "id": 21,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/ghost.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "7b91616effccf4b48024902d3d905b66955f6827eea47cae5f9141f6ff553fb6"
+  },
+  {
+    "id": 22,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/cat.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "b0f5a5e62a273376767e6df1e16060650cd92ac6ea9d99ea74e6ad026537dcf0"
+  },
+  {
+    "id": 23,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/wizard-face.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "20fbc45ec55e019fe970b26d2f5f88a5cddc60b584ba7d1532b27ee1fcd17a0a"
+  },
+  {
+    "id": 24,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/frog.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "c352c16290ed6bb83694d36d13041b196bbc78aa51024c570ec35d8f86d8e675"
+  },
+  {
+    "id": 25,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/lyre.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "2781700fcb4ec7de561300092491634b9177ef26e9ceea1ec535d64c34d23c22"
+  },
+  {
+    "id": 26,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/wizard-face.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "20fbc45ec55e019fe970b26d2f5f88a5cddc60b584ba7d1532b27ee1fcd17a0a"
+  },
+  {
+    "id": 27,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/woman-elf-face.svg",
+    "author": "delapouite",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "bd9a17675d1dc54cd2fec8c9ff094902dc33e7d0c455e5544e76a0760095df86"
+  },
+  {
+    "id": 28,
+    "source": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/fairy-wand.svg",
+    "author": "lorc",
+    "license": "CC-BY-3.0",
+    "modification": "Background removed; rasterized as a white mask; colored by the renderer",
+    "sha256": "99385bf700b12309c9dc5f254c150244b1bb133d5099a66a7dffc8ac42f4b602"
+  }
+]

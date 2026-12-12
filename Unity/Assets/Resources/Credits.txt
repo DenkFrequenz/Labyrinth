@@ -1,0 +1,11 @@
+Illustrationen: eigens generierte Spielgrafiken (Imagegen).
+3D-Figuren und Umgebung: eigene Modellierung.
+Spielgeräusche: Kenney, Casino Audio (CC0).
+https://kenney.nl/assets/casino-audio
+Musik: 'The Illusionist' by Scott Buckley — released under CC-BY 4.0. www.scottbuckley.com.au
+https://www.scottbuckley.com.au/library/the-illusionist/
+https://creativecommons.org/licenses/by/4.0/
+Musik für Hintergrundwiedergabe im Pegel angepasst, als Ogg gespeichert und mit Überblendung wiederholt.
+Schriften: DejaVu Sans (Bitstream Vera License) und Cinzel (OFL 1.1).
+Regelreferenz: Labyrinth 2021 und Junior Labyrinth 2022, Max J. Kobbert / Ravensburger.
+Dies ist kein offizielles Ravensburger-Produkt.
